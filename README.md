@@ -24,5 +24,5 @@
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
 
-   ## รูปภาพผลการทำงาน (Screenshots / Demo)
+## รูปภาพผลการทำงาน (Screenshots / Demo)
    <img width="1903" height="1055" alt="Screenshot 2026-12-18 120659" src="https://github.com/user-attachments/assets/fb1f67bf-7868-43a7-bbf5-5d5e8ce8b051" />
