@@ -24,5 +24,13 @@
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
 
+2. ติดตั้งไลบรารีที่จำเป็น
+   ```powershell
+   pip install -r requirements.txt
+
+4. รันโปรแกรม
+   ```powershell
+   python app.py
+
 ## รูปภาพผลการทำงาน (Screenshots / Demo)
    <img width="1903" height="1055" alt="Screenshot 2026-12-18 120659" src="https://github.com/user-attachments/assets/fb1f67bf-7868-43a7-bbf5-5d5e8ce8b051" />
